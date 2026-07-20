@@ -1,0 +1,6 @@
+{
+  "name": "Hospital Patient Management System",
+  "description": "A modern, premium enterprise healthcare platform for patient tracking, treatment progress, doctor performance, and recovery analytics, with role-based access controls.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
